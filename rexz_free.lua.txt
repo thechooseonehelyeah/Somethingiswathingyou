@@ -1,12 +1,3 @@
--- === GHUB FREE (ALL FREE / NO PREMIUM LOCK) ===
-getgenv().GHUBFREE_WM = "WM_b746742a_1797490966"
--- Script: ghubbaru.lua
--- IP Hash: b746742a
--- Time: 2026-12-17 07:02:46
--- === END ===
-
-
-
 if not game:IsLoaded() then
     game.Loaded:Wait()
 end
@@ -78267,5 +78258,3 @@ task.spawn(fn26, getgenv().__NuBfSt)
 local restoreSettings = getgenv().__GantengHubRestoreSettings
 if type(restoreSettings) == "function" then task.delay(1.5, restoreSettings) end
 return
-
-loadstring(game:HttpGet("https://isnahamzah.site/UTD/cing2.lua"))()
